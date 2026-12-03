@@ -31,7 +31,7 @@
   <g class="in s2">
     <rect x="407" y="1" width="386" height="148" rx="16" fill="url(#card)" stroke="#818cf8" stroke-opacity="0.35"/>
     <text class="t num" x="438" y="78" fill="url(#n2)">35</text>
-    <text class="t lbl" x="440" y="114">repositorios, la mayoría privados</text>
+    <text class="t lbl" x="440" y="114">repositorios</text>
   </g>
   <g class="in s3">
     <rect x="813" y="1" width="386" height="148" rx="16" fill="url(#card)" stroke="#c084fc" stroke-opacity="0.35"/>
