@@ -78,3 +78,7 @@ Analiza un proyecto React/TypeScript con el compilador de TypeScript y dibuja el
 
 **Redes**<br>
 <img src="https://img.shields.io/badge/Cisco-c026d3?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"> <img src="https://img.shields.io/badge/MikroTik-c026d3?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"> <img src="https://img.shields.io/badge/Fortinet-c026d3?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet">
+
+## Contacto
+
+<a href="https://www.linkedin.com/in/valen-t"><img src="https://img.shields.io/badge/LinkedIn-valen--t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
