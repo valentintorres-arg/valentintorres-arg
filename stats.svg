@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#151d3b"/>
+    </linearGradient>
+    <linearGradient id="n1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="n2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="n3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .num { font-size: 52px; font-weight: 700; }
+    .lbl { font-size: 17px; fill: #94a3b8; }
+    .in { animation: in .9s ease-out both; }
+    .s2 { animation-delay: .2s } .s3 { animation-delay: .4s }
+    @keyframes in { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+  </style>
+
+  <g class="in">
+    <rect x="1" y="1" width="386" height="148" rx="16" fill="url(#card)" stroke="#2dd4bf" stroke-opacity="0.35"/>
+    <text class="t num" x="32" y="78" fill="url(#n1)">1.372</text>
+    <text class="t lbl" x="34" y="114">contribuciones en el último año</text>
+  </g>
+  <g class="in s2">
+    <rect x="407" y="1" width="386" height="148" rx="16" fill="url(#card)" stroke="#818cf8" stroke-opacity="0.35"/>
+    <text class="t num" x="438" y="78" fill="url(#n2)">35</text>
+    <text class="t lbl" x="440" y="114">repositorios, la mayoría privados</text>
+  </g>
+  <g class="in s3">
+    <rect x="813" y="1" width="386" height="148" rx="16" fill="url(#card)" stroke="#c084fc" stroke-opacity="0.35"/>
+    <text class="t num" x="844" y="78" fill="url(#n3)">3</text>
+    <text class="t lbl" x="846" y="114">sistemas funcionando en producción</text>
+  </g>
+</svg>

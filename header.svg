@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#121a36"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#99f6e4"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.7"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .t { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+    .drift1 { animation: drift1 14s ease-in-out infinite alternate; }
+    .drift2 { animation: drift2 18s ease-in-out infinite alternate; }
+    @keyframes drift1 { to { transform: translate(60px, -30px); } }
+    @keyframes drift2 { to { transform: translate(-70px, 25px); } }
+    .node { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .d1 { animation-delay: .4s } .d2 { animation-delay: .9s } .d3 { animation-delay: 1.4s }
+    .d4 { animation-delay: 1.9s } .d5 { animation-delay: 2.4s }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .85 } 50% { transform: scale(1.35); opacity: 1 } }
+    .flow { stroke-dasharray: 6 10; animation: flow 2.5s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <ellipse class="drift1" cx="180" cy="300" rx="360" ry="220" fill="url(#glowTeal)"/>
+    <ellipse class="drift2" cx="1040" cy="40" rx="380" ry="240" fill="url(#glowViolet)"/>
+
+    <!-- grafo de nodos -->
+    <g stroke="url(#edge)" stroke-width="1.6" fill="none">
+      <line x1="820" y1="90" x2="930" y2="150"/>
+      <line x1="930" y1="150" x2="1060" y2="100"/>
+      <line x1="930" y1="150" x2="900" y2="250"/>
+      <line x1="900" y1="250" x2="1030" y2="230"/>
+      <line x1="1060" y1="100" x2="1030" y2="230"/>
+      <line x1="1060" y1="100" x2="1140" y2="170"/>
+      <line x1="1030" y1="230" x2="1140" y2="170"/>
+      <line x1="820" y1="90" x2="760" y2="200"/>
+      <line x1="760" y1="200" x2="900" y2="250"/>
+      <line class="flow" x1="930" y1="150" x2="1030" y2="230" stroke="#5eead4" stroke-opacity="0.9"/>
+      <line class="flow" x1="820" y1="90" x2="1060" y2="100" stroke="#c4b5fd" stroke-opacity="0.7"/>
+    </g>
+    <g>
+      <circle class="node" cx="820" cy="90" r="6" fill="#2dd4bf"/>
+      <circle class="node d1" cx="930" cy="150" r="9" fill="#5eead4"/>
+      <circle class="node d2" cx="1060" cy="100" r="7" fill="#818cf8"/>
+      <circle class="node d3" cx="900" cy="250" r="6" fill="#2dd4bf"/>
+      <circle class="node d4" cx="1030" cy="230" r="8" fill="#a78bfa"/>
+      <circle class="node d5" cx="1140" cy="170" r="6" fill="#c084fc"/>
+      <circle class="node d2" cx="760" cy="200" r="5" fill="#67e8f9"/>
+    </g>
+
+    <!-- texto -->
+    <text class="t" x="64" y="92" fill="#5eead4" font-size="16" font-weight="600" letter-spacing="4">HOLA, SOY</text>
+    <text class="t" x="62" y="160" fill="url(#name)" font-size="64" font-weight="700">Valentín Torres</text>
+    <rect x="64" y="182" width="300" height="5" rx="2.5" fill="url(#bar)"/>
+    <text class="t" x="64" y="228" fill="#e2e8f0" font-size="22" font-weight="500">PostgreSQL · Bases de datos · Desarrollo full-stack</text>
+    <text class="t" x="64" y="264" fill="#94a3b8" font-size="18">Fundador de valtinq  ·  Ing. en Sistemas, UTN FRLP  ·  Buenos Aires</text>
+  </g>
+</svg>
