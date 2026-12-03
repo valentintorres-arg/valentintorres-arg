@@ -14,7 +14,7 @@ Hago sistemas de gestión que usan clientes reales, y me estoy especializando en
 ## En qué estoy trabajando
 
 - **IPS** (pasantía, desde ago 2026): auditoría de accesos y permisos en PostgreSQL, monitoreo de bases en varios servidores con Grafana + Prometheus, desarrollo de ETL en Python. También Docker, Solaris y Adabas.
-- **UTN FRLP, Soporte IT** (desde oct 2024): infraestructura y redes con equipos Cisco, Mikrotik y Fortinet, VLANs, monitoreo con Zabbix y gestión de incidentes.
+- **UTN FRLP, Soporte IT** (desde oct 2024): infraestructura y redes con equipos Cisco, Mikrotik y Fortinet, VLANs y gestión de incidentes.
 - **valtinq** (desde oct 2025): mi emprendimiento de software a medida. Sistemas de gestión, facturación electrónica y automatizaciones.
 
 ---
@@ -74,7 +74,7 @@ Analiza un proyecto React/TypeScript con el compilador de TypeScript y dibuja el
 <img src="https://img.shields.io/badge/Docker-6d28d9?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Linux-6d28d9?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Nginx-6d28d9?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"> <img src="https://img.shields.io/badge/Cloudflare-6d28d9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/GitHub%20Actions-6d28d9?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/AWS-6d28d9?style=for-the-badge" alt="AWS">
 
 **Monitoreo**<br>
-<img src="https://img.shields.io/badge/Grafana-9333ea?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"> <img src="https://img.shields.io/badge/Prometheus-9333ea?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"> <img src="https://img.shields.io/badge/Zabbix-9333ea?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
+<img src="https://img.shields.io/badge/Grafana-9333ea?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"> <img src="https://img.shields.io/badge/Prometheus-9333ea?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus">
 
 **Redes**<br>
 <img src="https://img.shields.io/badge/Cisco-c026d3?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"> <img src="https://img.shields.io/badge/MikroTik-c026d3?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"> <img src="https://img.shields.io/badge/Fortinet-c026d3?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet">
